@@ -1,0 +1,25 @@
+{
+    "scanned_at": "2026-04-29T17:49:09.612975",
+    "target_folder": "C:\\Users\\Divah\\OneDrive\\Desktop\\FileSentinel\\demo_folder",
+    "report": {
+        "added": [
+            "evil.ps1",
+            "newfile.txt"
+        ],
+        "deleted": [
+            "keepme.txt"
+        ],
+        "modified": [
+            "notes.txt"
+        ],
+        "renamed": [
+            {
+                "old_path": "oldname.txt",
+                "new_path": "renamed.txt"
+            }
+        ],
+        "suspicious_added": [
+            "evil.ps1"
+        ]
+    }
+}

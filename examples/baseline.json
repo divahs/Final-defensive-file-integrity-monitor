@@ -1,0 +1,36 @@
+{
+    "created_at": "2026-04-29T17:56:01.833554",
+    "target_folder": "C:\\Users\\Divah\\OneDrive\\Desktop\\FileSentinel\\demo_folder",
+    "files": {
+        "evil.ps1": {
+            "hash": "4cfe28b295986fb6abdca21444e973eae3d123708977790642796b30bffb99e2",
+            "size": 21,
+            "modified_time": 1777499300.9673407,
+            "extension": ".ps1"
+        },
+        "newfile.txt": {
+            "hash": "8d403e3f1076328cc05183e4625c97c77738e278ae522d5cfbc219b6a266d51c",
+            "size": 17,
+            "modified_time": 1777499295.7013037,
+            "extension": ".txt"
+        },
+        "notes.txt": {
+            "hash": "f47c60f82e3664adc33262ca471701c809f2b5acc1c2ce8c9357e329325eaf23",
+            "size": 34,
+            "modified_time": 1777499286.4245489,
+            "extension": ".txt"
+        },
+        "renamed.txt": {
+            "hash": "8873834099d01d0d21870002545b669e78d4c41b5dfb8fa131c231f823ce60ab",
+            "size": 11,
+            "modified_time": 1777498921.048568,
+            "extension": ".txt"
+        },
+        "subfolder\\report.txt": {
+            "hash": "889ba7f930e2689abc490c33d69d2aa1751914cb0af1c81cfcd0e730c31e50d9",
+            "size": 14,
+            "modified_time": 1777498929.4742649,
+            "extension": ".txt"
+        }
+    }
+}
